@@ -9,9 +9,9 @@ I blog at [https://david.gardiner.net.au](https://david.gardiner.net.au) and am 
 ## Recent blog posts
 
 <!--START_SECTION:posts-->
+* [Data types for SQL Server primary keys and indexes](https:&#x2F;&#x2F;david.gardiner.net.au&#x2F;2026&#x2F;12&#x2F;sql-data-types-indexes)
 * [SQL Server primary and clustered index keys](https:&#x2F;&#x2F;david.gardiner.net.au&#x2F;2026&#x2F;11&#x2F;sql-primary-keys)
 * [DDD Adelaide 2026](https:&#x2F;&#x2F;david.gardiner.net.au&#x2F;2026&#x2F;11&#x2F;ddd-adelaide)
 * [C# 15 - Closed hierarchies](https:&#x2F;&#x2F;david.gardiner.net.au&#x2F;2026&#x2F;11&#x2F;closed-hierarchies)
 * [C# 15 - Union types](https:&#x2F;&#x2F;david.gardiner.net.au&#x2F;2026&#x2F;11&#x2F;union-types)
-* [C# 15 - Collection expression arguments](https:&#x2F;&#x2F;david.gardiner.net.au&#x2F;2026&#x2F;11&#x2F;collection-expression-arguments)
 <!--END_SECTION:posts-->
