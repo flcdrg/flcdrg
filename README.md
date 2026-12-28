@@ -9,9 +9,9 @@ I blog at [https://david.gardiner.net.au](https://david.gardiner.net.au) and am 
 ## Recent blog posts
 
 <!--START_SECTION:posts-->
+* [Aspire custom command - SQL connect](https:&#x2F;&#x2F;david.gardiner.net.au&#x2F;2026&#x2F;12&#x2F;aspire-sql-connect)
 * [Aspire custom command - import SQL bacpac](https:&#x2F;&#x2F;david.gardiner.net.au&#x2F;2026&#x2F;12&#x2F;aspire-sql-restore-bacpac)
 * [varchar vs varchar(max)](https:&#x2F;&#x2F;david.gardiner.net.au&#x2F;2026&#x2F;12&#x2F;varchar-max)
 * [HP LaserJet MFP M234sdw Err 75](https:&#x2F;&#x2F;david.gardiner.net.au&#x2F;2026&#x2F;12&#x2F;hp-laserjet-err-75)
 * [Data types for SQL Server primary keys and indexes](https:&#x2F;&#x2F;david.gardiner.net.au&#x2F;2026&#x2F;12&#x2F;sql-data-types-indexes)
-* [SQL Server primary and clustered index keys](https:&#x2F;&#x2F;david.gardiner.net.au&#x2F;2026&#x2F;11&#x2F;sql-primary-keys)
 <!--END_SECTION:posts-->
